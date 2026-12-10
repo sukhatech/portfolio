@@ -4,391 +4,1010 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sukha Ranjan Barik — Frontend Developer</title>
+    <title>Sukha® — Full-Stack & Frontend Developer Portfolio</title>
     <meta name="description"
-        content="Sukha Ranjan Barik — Frontend Developer specializing in HTML, CSS & JavaScript. Currently pursuing Masters at Trident Acadamy of Creative Technology .">
-    <meta name="keywords" content="Sukha Ranjan Barik, Frontend Developer, HTML, CSS, JavaScript, Portfolio">
-    <meta name="author" content="Sukha Ranjan Barik">
+        content="Portfolio of Sukha Ranjan Barik — Full-Stack MERN & Frontend Developer building user-centered digital experiences.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!-- Custom Cursor -->
-    <div class="cursor" id="cursor"></div>
-    <div class="cursor-follower" id="cursor-follower"></div>
+    <!-- Top Header -->
+    <header class="site-header" id="site-header">
+        <div class="header-inner">
+            <a href="#hero" class="brand-logo">Sukha<span>®</span></a>
 
-    <!-- Loader -->
-    <div class="loader" id="loader">
-        <div class="loader-text">
-            <span class="loader-letter" style="--i:0">S</span>
-            <span class="loader-letter" style="--i:1">U</span>
-            <span class="loader-letter" style="--i:2">K</span>
-            <span class="loader-letter" style="--i:3">H</span>
-            <span class="loader-letter" style="--i:4">A</span>
-            <span class="loader-dot">.</span>
-        </div>
-    </div>
+            <nav class="desktop-nav" aria-label="Primary Navigation">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
 
-    <!-- Navigation -->
-    <header class="header" id="header">
-        <nav class="nav">
-            <a href="#" class="nav-logo">
-                Sukha<span class="accent-dot">.</span>
-            </a>
-            <div class="nav-links" id="nav-links">
-                <a href="#about" class="nav-link" data-text="About">About</a>
-                <a href="#skills" class="nav-link" data-text="Skills">Skills</a>
-                <a href="#projects" class="nav-link" data-text="Projects">Projects</a>
-                <a href="#contact" class="nav-link" data-text="Contact">Contact</a>
-            </div>
-            <a href="mailto:sukharanjan@email.com" class="nav-email">hello@sukha.dev</a>
-            <button class="nav-menu-btn" id="menu-btn" aria-label="Toggle menu">
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
                 <span></span>
                 <span></span>
             </button>
-        </nav>
+        </div>
     </header>
 
-    <!-- Mobile Menu -->
-    <div class="mobile-menu" id="mobile-menu">
-        <div class="mobile-menu-links">
-            <a href="#about" class="mobile-link">About</a>
-            <a href="#skills" class="mobile-link">Skills</a>
-            <a href="#projects" class="mobile-link">Projects</a>
-            <a href="#contact" class="mobile-link">Contact</a>
-            <a href="mailto:sukharanjan@email.com" class="mobile-link mobile-email">hello@sukha.dev</a>
+    <!-- Fullscreen Dark Menu Overlay -->
+    <div class="fullscreen-menu" id="fullscreen-menu" aria-hidden="true">
+        <div class="menu-bg-portrait">
+            <img src="images/hero-portrait.png" alt="" aria-hidden="true">
+        </div>
+        <div class="menu-grid-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="menu-top-bar">
+            <a href="#hero" class="brand-logo menu-brand">Sukha<span>®</span></a>
+            <button class="menu-close" id="menu-close" aria-label="Close menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="menu-content">
+            <nav class="menu-links" aria-label="Full Menu">
+                <a href="#hero" class="menu-big-link">
+                    <span>HOME</span>
+                    <span class="menu-plus">+</span>
+                </a>
+                <a href="#about" class="menu-big-link">
+                    <span>ABOUT</span>
+                    <span class="menu-plus">+</span>
+                </a>
+                <a href="#services" class="menu-big-link">
+                    <span>SERVICES</span>
+                    <span class="menu-plus">+</span>
+                </a>
+                <a href="#projects" class="menu-big-link">
+                    <span>PROJECTS</span>
+                    <span class="menu-plus">+</span>
+                </a>
+                <a href="#contact" class="menu-big-link">
+                    <span>CONTACT</span>
+                    <span class="menu-plus">+</span>
+                </a>
+            </nav>
+
+            <div class="menu-info-col">
+                <div class="menu-info-block">
+                    <span class="menu-info-label">Location &amp; Education</span>
+                    <p class="menu-info-value">India — M.Tech, Trident Engineering College</p>
+                </div>
+                <div class="menu-info-block">
+                    <span class="menu-info-label">Contact Mail</span>
+                    <a href="mailto:sukhabarik3@gmail.com" class="menu-info-value menu-mail-link">sukhabarik3@gmail.com</a>
+                </div>
+                <div class="menu-info-block">
+                    <span class="menu-info-label">Availability</span>
+                    <p class="menu-info-value">Open for Projects &amp; Full-Time Roles</p>
+                    <span class="menu-info-sub">Monday – Saturday</span>
+                </div>
+                <div class="menu-socials">
+                    <a href="https://github.com/sukhatech" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+                        class="social-circle">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
+                        class="social-circle">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                        </svg>
+                    </a>
+                    <a href="mailto:sukhabarik3@gmail.com" aria-label="Email" class="social-circle">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
         </div>
     </div>
 
     <!-- Hero Section -->
     <section class="hero" id="hero">
-        <div class="hero-bg-glow"></div>
-        <div class="hero-content">
-            <div class="hero-tag">
-                <span class="hero-tag-line"></span>
-                <span class="hero-tag-text">Frontend Developer</span>
-            </div>
-            <h1 class="hero-title">
-                <span class="hero-line hero-line-1">
-                    <span class="hero-word reveal-text" data-delay="0">Sukha</span>
-                    <span class="hero-word reveal-text" data-delay="1">Ranjan</span>
-                </span>
-                <span class="hero-line hero-line-2">
-                    <span class="hero-word hero-outline reveal-text" data-delay="2">Barik</span>
-                    <span class="hero-word hero-accent reveal-text" data-delay="3">.</span>
-                </span>
-            </h1>
-            <div class="hero-bottom">
-                <div class="hero-description">
-                    <p>Building digital experiences with</p>
-                    <p>HTML, CSS & JavaScript</p>
-                </div>
-                <div class="hero-scroll">
-                    <div class="scroll-line"></div>
-                    <span>Scroll</span>
-                </div>
-            </div>
+        <div class="hero-grid-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
         </div>
-        <div class="hero-marquee">
-            <div class="marquee-track">
-                <span>Frontend Developer</span>
-                <span>•</span>
-                <span>Web Enthusiast</span>
-                <span>•</span>
-                <span>Creative Coder</span>
-                <span>•</span>
-                <span>Frontend Developer</span>
-                <span>•</span>
-                <span>Web Enthusiast</span>
-                <span>•</span>
-                <span>Creative Coder</span>
-                <span>•</span>
-            </div>
-        </div>
-    </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="section-container">
-            <div class="section-label">
-                <span class="label-number">01</span>
-                <span class="label-line"></span>
-                <span class="label-text">About Me</span>
-            </div>
-            <div class="about-grid">
-                <div class="about-visual">
-                    <div class="about-image-wrapper">
-                        <div class="about-image-frame"></div>
-                        <div class="about-image-placeholder">
-                            <span class="placeholder-initials">SR</span>
-                        </div>
-                    </div>
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <span class="stat-number" data-count="3">0</span>
-                            <span class="stat-label">Core Skills</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
-                            <span class="stat-label">Projects</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-content">
-                    <h2 class="about-title">
-                        <span class="about-title-line">Crafting the web,</span>
-                        <span class="about-title-line">one pixel at a <em>time</em></span>
-                    </h2>
-                    <div class="about-text">
-                        <p>
-                            I'm <strong>Sukha Ranjan Barik</strong>, a passionate frontend developer currently pursuing
-                            my
-                            <strong>Master's degree</strong> at <strong>Trident Engineering College</strong>. I bring
-                            ideas to life
-                            through clean code and thoughtful design.
-                        </p>
-                        <p>
-                            My journey in web development started with curiosity and has evolved into a deep passion
-                            for creating beautiful, functional digital experiences. I specialize in building responsive,
-                            accessible websites using modern web technologies.
-                        </p>
-                        <p>
-                            When I'm not coding, I'm exploring new web technologies, contributing to open source,
-                            and constantly pushing the boundaries of what's possible on the web.
-                        </p>
-                    </div>
-                    <div class="about-details">
-                        <div class="detail-item">
-                            <span class="detail-label">Education</span>
-                            <span class="detail-value">M.Tech — Trident Engineering College</span>
-                        </div>
-                        <div class="detail-item">
-                            <span class="detail-label">Location</span>
-                            <span class="detail-value">India</span>
-                        </div>
-                        <div class="detail-item">
-                            <span class="detail-label">Focus</span>
-                            <span class="detail-value">Frontend Development</span>
-                        </div>
-                    </div>
+        <div class="hero-watermark" aria-hidden="true">SUKHA</div>
+
+        <div class="hero-portrait-stage">
+            <img src="images/hero-portrait.png" alt="Sukha Ranjan Barik" class="hero-cutout">
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-left">
+                <p class="hero-intro">
+                    I BUILD USER-CENTERED DIGITAL EXPERIENCES THAT ARE SIMPLE, SMART AND IMPACTFUL.
+                </p>
+
+                <div class="hero-name-lockup">
+                    <span class="hero-year">©2026</span>
+                    <h1 class="hero-display-name">SUKHA</h1>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
-    <section class="skills" id="skills">
-        <div class="section-container">
-            <div class="section-label">
-                <span class="label-number">02</span>
-                <span class="label-line"></span>
-                <span class="label-text">Skills</span>
+    <!-- Core Stack / Trust Strip -->
+    <section class="brand-strip">
+        <div class="section-grid-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container brand-strip-inner">
+            <div class="brand-strip-label">
+                <span>CORE STACK &amp;</span>
+                <span>TECHNOLOGIES</span>
             </div>
-            <h2 class="skills-heading">
-                <span>Technologies</span>
-                <span class="skills-heading-outline">I Work With</span>
+            <div class="brand-strip-logos">
+                <div class="stack-logo-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <circle cx="12" cy="12" r="2.2" />
+                        <ellipse cx="12" cy="12" rx="10" ry="4" />
+                        <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)" />
+                        <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)" />
+                    </svg>
+                    <span>React 19</span>
+                </div>
+                <div class="stack-logo-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2" />
+                        <polyline points="12 22 12 12 21 7" />
+                        <line x1="12" y1="12" x2="3" y2="7" />
+                    </svg>
+                    <span>Node.js</span>
+                </div>
+                <div class="stack-logo-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <path d="M12 2C9 6.5 7 9.5 7 13a5 5 0 0 0 10 0c0-3.5-2-6.5-5-11z" />
+                        <line x1="12" y1="14" x2="12" y2="22" />
+                    </svg>
+                    <span>MongoDB</span>
+                </div>
+                <div class="stack-logo-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <path d="M4 8c2-3 5-3 7 0s5 3 7 0" />
+                        <path d="M4 15c2-3 5-3 7 0s5 3 7 0" />
+                    </svg>
+                    <span>Tailwind 4</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Impact Section -->
+    <section class="about-section" id="about">
+        <div class="section-grid-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container">
+            <div class="eyebrow-badge reveal">
+                <span class="eyebrow-icon">+</span>
+                <span>BETTER DIGITAL JOURNEYS</span>
+            </div>
+
+            <h2 class="display-heading reveal">
+                <span>MY IMPACT</span>
+                <span class="text-muted">THROUGH FULL-STACK</span>
+                <span>DEVELOPMENT</span>
             </h2>
-            <div class="skills-grid">
-                <div class="skill-card" data-skill="html">
-                    <div class="skill-card-inner">
-                        <div class="skill-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                <path
-                                    d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                            </svg>
+
+            <div class="about-bento">
+                <!-- Left Column: Square Framed Photo -->
+                <div class="about-photo-col reveal">
+                    <div class="framed-media-card">
+                        <span class="crosshair tl">+</span>
+                        <span class="crosshair tr">+</span>
+                        <span class="crosshair bl">+</span>
+                        <span class="crosshair br">+</span>
+                        <div class="framed-media-inner">
+                            <img src="images/about.jpg" alt="Sukha Ranjan Barik">
                         </div>
-                        <div class="skill-info">
-                            <h3 class="skill-name">HTML5</h3>
-                            <p class="skill-desc">Semantic markup, accessibility, SEO-friendly structure & modern HTML
-                                APIs</p>
-                        </div>
-                        <div class="skill-level">
-                            <div class="level-bar">
-                                <div class="level-fill" data-level="70"></div>
-                            </div>
-                            <span class="level-text">Intermediate</span>
-                        </div>
-                        <div class="skill-number">01</div>
                     </div>
                 </div>
-                <div class="skill-card" data-skill="css">
-                    <div class="skill-card-inner">
-                        <div class="skill-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                <path
-                                    d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42" />
-                            </svg>
-                        </div>
-                        <div class="skill-info">
-                            <h3 class="skill-name">CSS3</h3>
-                            <p class="skill-desc">Flexbox, Grid, animations, responsive design & modern CSS features</p>
-                        </div>
-                        <div class="skill-level">
-                            <div class="level-bar">
-                                <div class="level-fill" data-level="65"></div>
-                            </div>
-                            <span class="level-text">Intermediate</span>
-                        </div>
-                        <div class="skill-number">02</div>
+
+                <!-- Middle Column: Spinning Asterisk + Bio -->
+                <div class="about-middle-col reveal">
+                    <div class="spinning-asterisk" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <line x1="24" y1="4" x2="24" y2="44" />
+                            <line x1="4" y1="24" x2="44" y2="24" />
+                            <line x1="9.86" y1="9.86" x2="38.14" y2="38.14" />
+                            <line x1="38.14" y1="9.86" x2="9.86" y2="38.14" />
+                        </svg>
+                    </div>
+                    <p class="about-bio-upper">
+                        HI, I'M <strong>SUKHA RANJAN BARIK</strong>, A FULL-STACK &amp; FRONTEND DEVELOPER CURRENTLY
+                        PURSUING MY M.TECH AT TRIDENT ENGINEERING COLLEGE, INDIA.
+                    </p>
+                    <div class="about-meta-pills">
+                        <span>M.Tech — Trident Engineering College</span>
+                        <span>India</span>
                     </div>
                 </div>
-                <div class="skill-card" data-skill="js">
-                    <div class="skill-card-inner">
-                        <div class="skill-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                <path d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
-                            </svg>
+
+                <!-- Right Column: Secondary Card + Stat Cards -->
+                <div class="about-right-col reveal">
+                    <div class="about-mini-visual">
+                        <div class="code-card-preview">
+                            <div class="code-dots"><span></span><span></span><span></span></div>
+                            <pre><code>const dev = {
+  name: "Sukha Ranjan Barik",
+  stack: ["React", "Node", "MongoDB"],
+  focus: "Clean &amp; Scalable UI"
+};</code></pre>
                         </div>
-                        <div class="skill-info">
-                            <h3 class="skill-name">JavaScript</h3>
-                            <p class="skill-desc">DOM manipulation, ES6+, async programming & interactive web
-                                experiences</p>
-                        </div>
-                        <div class="skill-level">
-                            <div class="level-bar">
-                                <div class="level-fill" data-level="60"></div>
-                            </div>
-                            <span class="level-text">Intermediate</span>
-                        </div>
-                        <div class="skill-number">03</div>
                     </div>
-                </div>
-            </div>
-            <!-- Skill Orbit Animation -->
-            <div class="skills-orbit">
-                <div class="orbit-ring orbit-ring-1"></div>
-                <div class="orbit-ring orbit-ring-2"></div>
-                <div class="orbit-ring orbit-ring-3"></div>
-                <div class="orbit-center">
-                    <span>&lt;/&gt;</span>
+
+                    <div class="stat-cards-stack">
+                        <div class="stat-box">
+                            <div class="stat-box-num">
+                                <span class="counter" data-target="10">0</span><span class="plus">+</span>
+                            </div>
+                            <div class="stat-box-info">
+                                <div class="stat-box-title">
+                                    <span class="eyebrow-icon sm">+</span>
+                                    <strong>PROJECTS COMPLETED</strong>
+                                </div>
+                                <p>Built responsive websites, interactive web apps, and full-stack MERN platforms.</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-box">
+                            <div class="stat-box-num">
+                                <span class="counter" data-target="8">0</span><span class="plus">+</span>
+                            </div>
+                            <div class="stat-box-info">
+                                <div class="stat-box-title">
+                                    <span class="eyebrow-icon sm">+</span>
+                                    <strong>CORE TECHNOLOGIES</strong>
+                                </div>
+                                <p>Working across HTML5, CSS3, JavaScript, React 19, Tailwind, Node.js &amp; MongoDB.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section class="projects" id="projects">
-        <div class="section-container">
-            <div class="section-label">
-                <span class="label-number">03</span>
-                <span class="label-line"></span>
-                <span class="label-text">Projects</span>
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="section-grid-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container">
+            <div class="eyebrow-badge reveal">
+                <span class="eyebrow-icon">+</span>
+                <span>MY SERVICES</span>
             </div>
-            <h2 class="projects-heading">
-                <span>Selected</span>
-                <span class="projects-heading-outline">Works</span>
+
+            <h2 class="display-heading reveal">
+                <span>POWERFUL</span>
+                <span>WEB <span class="text-muted">SOLUTIONS</span></span>
+                <span class="text-muted">FOR YOUR BRAND</span>
             </h2>
-            <div class="projects-list">
-                <div class="project-item">
-                    <div class="project-index">01</div>
-                    <div class="project-info">
-                        <h3 class="project-title">Personal Portfolio</h3>
-                        <p class="project-desc">A modern, responsive portfolio website built with pure HTML, CSS, and
-                            JavaScript featuring smooth animations and a dark theme.</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML5</span>
-                            <span class="tag">CSS3</span>
-                            <span class="tag">JavaScript</span>
+
+            <div class="services-list">
+                <!-- Service 001 -->
+                <div class="service-row reveal">
+                    <div class="service-num">
+                        <span class="asterisk-orange">✳</span> 001
+                    </div>
+                    <div class="service-body">
+                        <h3>FRONTEND DEVELOPMENT</h3>
+                        <p>Crafting fast, responsive, and accessible user interfaces with clean semantic code and modern
+                            animations.</p>
+                        <div class="service-pills">
+                            <span>HTML5 &amp; CSS3</span>
+                            <span>Modern JavaScript</span>
+                            <span>React 19</span>
+                            <span>Tailwind CSS 4</span>
+                            <span>Responsive Design</span>
                         </div>
                     </div>
-                    <div class="project-arrow">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
-                        </svg>
+                    <div class="service-preview-box">
+                        <div class="service-visual visual-frontend">
+                            <div class="sv-browser">
+                                <div class="sv-bar"><span></span><span></span><span></span></div>
+                                <div class="sv-hero-block">
+                                    <div class="sv-pill">UI ARCHITECTURE</div>
+                                    <div class="sv-line lg"></div>
+                                    <div class="sv-line md"></div>
+                                </div>
+                                <div class="sv-grid-2">
+                                    <div class="sv-tile accent"></div>
+                                    <div class="sv-tile"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-slider-dots">
+                            <button class="s-dot active" aria-label="Slide 1"></button>
+                            <button class="s-dot" aria-label="Slide 2"></button>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-index">02</div>
-                    <div class="project-info">
-                        <h3 class="project-title">Weather Dashboard</h3>
-                        <p class="project-desc">An interactive weather application with real-time data, dynamic
-                            backgrounds and smooth UI transitions.</p>
-                        <div class="project-tags">
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">API</span>
-                            <span class="tag">CSS3</span>
+
+                <!-- Service 002 -->
+                <div class="service-row reveal">
+                    <div class="service-num">
+                        <span class="asterisk-orange">✳</span> 002
+                    </div>
+                    <div class="service-body">
+                        <h3>FULL-STACK MERN APPS</h3>
+                        <p>Building complete end-to-end web applications from MongoDB schemas and Express APIs to React
+                            storefronts.</p>
+                        <div class="service-pills">
+                            <span>Node.js &amp; Express 5</span>
+                            <span>MongoDB &amp; Mongoose</span>
+                            <span>RESTful APIs</span>
+                            <span>JWT Authentication</span>
+                            <span>TanStack React Query</span>
                         </div>
                     </div>
-                    <div class="project-arrow">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
-                        </svg>
+                    <div class="service-preview-box">
+                        <div class="service-visual visual-mern">
+                            <div class="sv-stack-diagram">
+                                <div class="sv-node">React 19 UI</div>
+                                <div class="sv-connector"></div>
+                                <div class="sv-node dark">Express 5 + JWT</div>
+                                <div class="sv-connector"></div>
+                                <div class="sv-node accent">MongoDB Atlas</div>
+                            </div>
+                        </div>
+                        <div class="service-slider-dots">
+                            <button class="s-dot active" aria-label="Slide 1"></button>
+                            <button class="s-dot" aria-label="Slide 2"></button>
+                        </div>
                     </div>
                 </div>
-                <div class="project-item">
-                    <div class="project-index">03</div>
-                    <div class="project-info">
-                        <h3 class="project-title">Landing Page Clone</h3>
-                        <p class="project-desc">Pixel-perfect recreation of a popular SaaS landing page with responsive
-                            design and micro-interactions.</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML5</span>
-                            <span class="tag">CSS3</span>
-                            <span class="tag">Responsive</span>
+
+                <!-- Service 003 -->
+                <div class="service-row reveal">
+                    <div class="service-num">
+                        <span class="asterisk-orange">✳</span> 003
+                    </div>
+                    <div class="service-body">
+                        <h3>E-COMMERCE &amp; DASHBOARDS</h3>
+                        <p>Developing full-featured online stores with carts, wishlists, coupons, order tracking, and
+                            admin analytics.</p>
+                        <div class="service-pills">
+                            <span>Product Catalogs</span>
+                            <span>Cart &amp; Wishlist</span>
+                            <span>Order Tracking</span>
+                            <span>Admin Analytics</span>
+                            <span>Recharts Visualization</span>
                         </div>
                     </div>
-                    <div class="project-arrow">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
-                        </svg>
+                    <div class="service-preview-box">
+                        <div class="service-visual visual-ecom">
+                            <div class="sv-dash">
+                                <div class="sv-dash-head">
+                                    <span>Sales Overview</span>
+                                    <span class="sv-badge">+24%</span>
+                                </div>
+                                <div class="sv-bars">
+                                    <span style="height: 45%"></span>
+                                    <span style="height: 70%"></span>
+                                    <span style="height: 55%"></span>
+                                    <span class="hot" style="height: 92%"></span>
+                                    <span style="height: 68%"></span>
+                                    <span style="height: 82%"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-slider-dots">
+                            <button class="s-dot active" aria-label="Slide 1"></button>
+                            <button class="s-dot" aria-label="Slide 2"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 004 -->
+                <div class="service-row reveal">
+                    <div class="service-num">
+                        <span class="asterisk-orange">✳</span> 004
+                    </div>
+                    <div class="service-body">
+                        <h3>API SECURITY &amp; PERFORMANCE</h3>
+                        <p>Hardening backend routes with encryption, rate limiting, and streamlined Vite bundles for
+                            snappy loads.</p>
+                        <div class="service-pills">
+                            <span>Helmet Security</span>
+                            <span>Express Rate Limit</span>
+                            <span>Bcryptjs Hashing</span>
+                            <span>Nodemailer SMTP</span>
+                            <span>Vite Build Optimization</span>
+                        </div>
+                    </div>
+                    <div class="service-preview-box">
+                        <div class="service-visual visual-sec">
+                            <div class="sv-sec-card">
+                                <div class="sv-shield">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                        <polyline points="9 12 11 14 15 10" />
+                                    </svg>
+                                </div>
+                                <div class="sv-sec-lines">
+                                    <span>JWT + Bcryptjs Verified</span>
+                                    <span>Helmet &amp; Rate Limiter Active</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-slider-dots">
+                            <button class="s-dot active" aria-label="Slide 1"></button>
+                            <button class="s-dot" aria-label="Slide 2"></button>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="section-container">
-            <div class="section-label">
-                <span class="label-number">04</span>
-                <span class="label-line"></span>
-                <span class="label-text">Contact</span>
+    <!-- Projects Showcase Section -->
+    <section class="projects-section" id="projects">
+        <div class="section-grid-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container">
+            <div class="eyebrow-badge reveal">
+                <span class="eyebrow-icon">+</span>
+                <span>PORTFOLIO</span>
             </div>
-            <div class="contact-content">
-                <h2 class="contact-title">
-                    <span class="contact-line">Let's work</span>
-                    <span class="contact-line contact-outline">together<span class="accent-dot">.</span></span>
+
+            <h2 class="display-heading reveal">
+                <span>OUR</span>
+                <span class="text-muted">PROJECTS.</span>
+            </h2>
+
+            <div class="projects-editorial-grid">
+                <!-- Featured Project 1 (Large Left) -->
+                <a href="https://github.com/sukhatech/istudioEcommerce" target="_blank" rel="noopener noreferrer"
+                    class="proj-card proj-large reveal">
+                    <div class="proj-media">
+                        <div class="proj-mockup mockup-istudio">
+                            <div class="mk-header">
+                                <span class="mk-brand">iStudio<span>.</span></span>
+                                <div class="mk-nav"><span>Shop</span><span>Orders</span><span>Admin</span></div>
+                            </div>
+                            <div class="mk-stage">
+                                <div class="mk-sphere"></div>
+                                <div class="mk-floating-tag">JWT Auth • Coupons • Reviews</div>
+                            </div>
+                            <div class="mk-bottom-strip">
+                                <span>React 19</span>
+                                <span>Tailwind 4</span>
+                                <span>Express 5</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="proj-footer">
+                        <div class="proj-name"><i class="orange-dot"></i> ISTUDIO E-COMMERCE</div>
+                        <div class="proj-type">/MERN Full-Stack</div>
+                    </div>
+                    <p class="proj-summary">Full-stack e-commerce platform with JWT auth, product catalog, reviews,
+                        wishlist &amp; cart, coupons, order tracking, and an admin analytics dashboard.</p>
+                </a>
+
+                <!-- Project 2 (Right Tall/Medium) -->
+                <a href="https://github.com/sukhatech/portfolio" target="_blank" rel="noopener noreferrer"
+                    class="proj-card proj-medium reveal">
+                    <div class="proj-media">
+                        <div class="proj-mockup mockup-portfolio">
+                            <div class="mk-orange-band">
+                                <span class="mk-tiny-tag">©2026</span>
+                                <div class="mk-big-word">SUKHA</div>
+                            </div>
+                            <div class="mk-light-band">
+                                <span>Editorial Grid</span>
+                                <span>Pure HTML / CSS / JS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="proj-footer">
+                        <div class="proj-name"><i class="orange-dot"></i> PERSONAL PORTFOLIO</div>
+                        <div class="proj-type">/Web Design</div>
+                    </div>
+                    <p class="proj-summary">Editorial portfolio crafted with pure HTML5, CSS3, and vanilla JavaScript
+                        featuring responsive gridlines and interactive animations.</p>
+                </a>
+
+                <!-- Project 3 (Full Width Showcase) -->
+                <a href="https://github.com/sukhatech/istudioEcommerce" target="_blank" rel="noopener noreferrer"
+                    class="proj-card proj-wide reveal">
+                    <div class="proj-media">
+                        <div class="proj-mockup mockup-admin">
+                            <div class="mk-admin-sidebar">
+                                <span class="active">Dashboard</span>
+                                <span>Products</span>
+                                <span>Orders</span>
+                                <span>Users</span>
+                            </div>
+                            <div class="mk-admin-main">
+                                <div class="mk-kpi-row">
+                                    <div class="mk-kpi"><strong>Revenue</strong><span>Recharts Live</span></div>
+                                    <div class="mk-kpi"><strong>Security</strong><span>Helmet + Rate Limit</span></div>
+                                    <div class="mk-kpi"><strong>Mailing</strong><span>Nodemailer SMTP</span></div>
+                                </div>
+                                <div class="mk-chart-bar">
+                                    <span style="width: 78%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="proj-footer">
+                        <div class="proj-name"><i class="orange-dot"></i> ISTUDIO ADMIN SUITE</div>
+                        <div class="proj-type">/Dashboard &amp; Security</div>
+                    </div>
+                    <p class="proj-summary">Integrated admin control panel inside iStudio E-Commerce for managing
+                        inventory, order statuses, user permissions, and sales charts.</p>
+                </a>
+
+                <!-- Project 4 (Bottom Left) -->
+                <div class="proj-card proj-half reveal">
+                    <div class="proj-media">
+                        <div class="proj-mockup mockup-weather">
+                            <div class="mk-weather-card">
+                                <span class="mk-city">BHUBANESWAR, IN</span>
+                                <div class="mk-temp">28°</div>
+                                <div class="mk-weather-meta">
+                                    <span>Real-time API</span>
+                                    <span>Dynamic UI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="proj-footer">
+                        <div class="proj-name"><i class="orange-dot"></i> WEATHER DASHBOARD</div>
+                        <div class="proj-type">/JavaScript &amp; API</div>
+                    </div>
+                    <p class="proj-summary">Interactive weather application displaying live forecasts, dynamic themed
+                        backgrounds, and smooth UI transitions.</p>
+                </div>
+
+                <!-- Project 5 (Bottom Right) -->
+                <div class="proj-card proj-half reveal">
+                    <div class="proj-media">
+                        <div class="proj-mockup mockup-saas">
+                            <div class="mk-saas-sphere"></div>
+                            <div class="mk-saas-lines">
+                                <span>SaaS Landing Page</span>
+                                <small>Pixel-accurate responsive layout</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="proj-footer">
+                        <div class="proj-name"><i class="orange-dot"></i> SAAS LANDING CLONE</div>
+                        <div class="proj-type">/UI Implementation</div>
+                    </div>
+                    <p class="proj-summary">Responsive recreation of a modern SaaS landing experience with clean grid
+                        alignment and subtle micro-interactions.</p>
+                </div>
+            </div>
+
+            <div class="projects-cta-row reveal">
+                <a href="https://github.com/sukhatech" target="_blank" rel="noopener noreferrer" class="btn-outline-square">
+                    <span class="btn-label">ALL REPOS ON GITHUB</span>
+                    <span class="btn-icon-box">↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Development Process Section -->
+    <section class="process-section">
+        <div class="section-grid-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container">
+            <div class="eyebrow-badge reveal">
+                <span class="eyebrow-icon">+</span>
+                <span>MY WORKFLOW</span>
+            </div>
+
+            <h2 class="display-heading reveal">
+                <span>BUILD PROCESS</span>
+                <span class="text-muted">THAT WORKS</span>
+            </h2>
+
+            <div class="process-grid">
+                <div class="process-card reveal">
+                    <div class="process-icon">◆</div>
+                    <div class="process-text">
+                        <h3>PLANNING</h3>
+                        <p>Understanding user flows, data models, and product goals to build a clear technical
+                            foundation.</p>
+                    </div>
+                </div>
+                <div class="process-card reveal">
+                    <div class="process-icon">✳</div>
+                    <div class="process-text">
+                        <h3>ARCHITECTURE</h3>
+                        <p>Designing responsive component hierarchies, clean CSS systems, and structured REST API routes.</p>
+                    </div>
+                </div>
+                <div class="process-card reveal">
+                    <div class="process-icon">⚡</div>
+                    <div class="process-text">
+                        <h3>DEVELOPMENT</h3>
+                        <p>Writing clean React, JavaScript, Node.js, and MongoDB code focused on speed and usability.</p>
+                    </div>
+                </div>
+                <div class="process-card reveal">
+                    <div class="process-icon">✦</div>
+                    <div class="process-text">
+                        <h3>REFINEMENT</h3>
+                        <p>Hardening security headers, polishing interactions, and testing across desktop and mobile
+                            screens.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me Bento Section -->
+    <section class="why-section">
+        <div class="section-grid-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container">
+            <div class="eyebrow-badge reveal">
+                <span class="eyebrow-icon">+</span>
+                <span>WHY WORK WITH ME</span>
+            </div>
+
+            <h2 class="display-heading reveal">
+                <span>FOCUSED ON</span>
+                <span>CODE <span class="text-muted">THAT</span></span>
+                <span class="text-muted">DELIVERS RESULTS</span>
+            </h2>
+
+            <div class="why-bento">
+                <div class="why-left-col">
+                    <div class="why-metric-card reveal">
+                        <div class="why-metric-label">
+                            <span class="eyebrow-icon sm">+</span>
+                            <span>ACADEMIC &amp; PRACTICAL</span>
+                        </div>
+                        <div class="why-metric-num">M.Tech</div>
+                        <p>Pursuing Master's degree at Trident Engineering College with hands-on full-stack builds.</p>
+                    </div>
+                    <div class="why-metric-card reveal">
+                        <div class="why-metric-label">
+                            <span class="eyebrow-icon sm">+</span>
+                            <span>RESPONSIVE FOCUS</span>
+                        </div>
+                        <div class="why-metric-num">100%</div>
+                        <p>Mobile-first layouts engineered for crisp rendering across phones, tablets, and desktops.</p>
+                    </div>
+                </div>
+
+                <div class="why-center-card reveal">
+                    <div class="why-center-top">
+                        <div class="mini-stack-badges">
+                            <span>React 19</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <p class="why-highlight-title">Full-Stack Capability</p>
+                    </div>
+                    <div class="why-center-quote">
+                        <div class="stars">★★★★★ <span>MERN + Vanilla JS</span></div>
+                        <blockquote>"From clean semantic HTML/CSS interfaces to JWT-secured Express &amp; MongoDB
+                            backends, every layer is built with clarity and purpose."</blockquote>
+                        <div class="quote-author">
+                            <img src="images/about.jpg" alt="Sukha Ranjan Barik">
+                            <div>
+                                <strong>Sukha Ranjan Barik</strong>
+                                <span>Trident Engineering College</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="why-right-col">
+                    <div class="why-photo-box reveal">
+                        <img src="images/about.jpg" alt="Sukha Ranjan Barik outdoors">
+                    </div>
+                    <div class="why-fast-card reveal">
+                        <div class="fast-bolt">⚡</div>
+                        <h4>FAST &amp; RELIABLE</h4>
+                        <p>Clean code structure, clear communication, and consistent attention to detail.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wide Showcase Banner -->
+            <div class="wide-showcase-banner reveal">
+                <div class="showcase-screen">
+                    <div class="showcase-topbar">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="showcase-url">github.com/sukhatech/istudioEcommerce</span>
+                    </div>
+                    <div class="showcase-split">
+                        <div class="showcase-code">
+                            <pre><code>// Express 5 + Helmet + Rate Limit
+app.use(helmet());
+app.use(rateLimit({ windowMs: 15 * 60 * 1000, max: 100 }));
+app.use('/api/products', productRoutes);
+app.use('/api/orders', protect, orderRoutes);</code></pre>
+                        </div>
+                        <div class="showcase-preview-card">
+                            <span class="eyebrow-badge light"><span class="eyebrow-icon sm">+</span> LIVE REPOSITORY</span>
+                            <h4>iStudio Full-Stack Architecture</h4>
+                            <p>Complete frontend + backend monorepo with seeded products, coupons, and secure checkout
+                                workflows.</p>
+                            <a href="https://github.com/sukhatech/istudioEcommerce" target="_blank"
+                                rel="noopener noreferrer" class="showcase-link">Explore Code on GitHub ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collaboration Plans (Dark Section with Interactive Toggle) -->
+    <section class="plans-section" id="plans">
+        <div class="container">
+            <div class="eyebrow-badge reveal">
+                <span class="eyebrow-icon">+</span>
+                <span>COLLABORATION</span>
+            </div>
+
+            <div class="plans-header-row reveal">
+                <h2 class="display-heading">
+                    <span>SIMPLE PLANS</span>
+                    <span class="text-muted">FOR EVERY NEED</span>
                 </h2>
-                <p class="contact-subtitle">Have a project in mind? Let's create something extraordinary.</p>
-                <div class="contact-links">
-                    <a href="mailto:sukharanjan@email.com" class="contact-link-item">
-                        <span class="contact-link-label">Email</span>
-                        <span class="contact-link-value">hello@sukha.dev</span>
-                        <span class="contact-link-arrow">→</span>
+
+                <div class="plan-toggle" role="tablist" aria-label="Collaboration Mode">
+                    <button class="toggle-btn" data-mode="sprint" role="tab" aria-selected="false">FRONTEND</button>
+                    <button class="toggle-btn active" data-mode="project" role="tab"
+                        aria-selected="true">FULL-STACK</button>
+                </div>
+            </div>
+
+            <div class="plans-card-grid reveal">
+                <div class="plan-dark-card plan-left">
+                    <span class="plan-badge" id="plan-badge">COMPLETE PACKAGE</span>
+                    <h3 id="plan-title">MERN FULL-STACK BUILD</h3>
+
+                    <div class="plan-meta-table">
+                        <div class="plan-meta-row">
+                            <span>DELIVERY FOCUS</span>
+                            <strong id="plan-timeline">End-to-End Web App</strong>
+                        </div>
+                        <div class="plan-meta-row">
+                            <span>CODEBASE</span>
+                            <strong id="plan-codebase">Clean Modular Repo</strong>
+                        </div>
+                        <div class="plan-meta-row">
+                            <span>PRIMARY STACK</span>
+                            <strong id="plan-stack">React 19 + Node + MongoDB</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="plan-dark-card plan-right">
+                    <div class="plan-right-top">
+                        <div>
+                            <span class="plan-badge" id="plan-scope-badge">CUSTOM SCOPE</span>
+                            <div class="plan-big-label" id="plan-highlight">Ready to Build<span>/Project</span></div>
+                        </div>
+                        <ul class="plan-checklist" id="plan-features">
+                            <li><span>↗</span> Responsive UI with Tailwind CSS 4</li>
+                            <li><span>↗</span> REST API with Express 5 &amp; MongoDB</li>
+                            <li><span>↗</span> JWT Auth &amp; Security Middleware</li>
+                            <li><span>↗</span> Interactive Dashboards &amp; Forms</li>
+                            <li><span>↗</span> Clean GitHub Documentation</li>
+                        </ul>
+                    </div>
+
+                    <div class="plan-guarantee">
+                        <div class="fast-bolt sm">⚡</div>
+                        <strong>QUALITY COMMITMENT</strong>
+                        <p>Focused on accessible interfaces, responsive layouts, and maintainable full-stack code.</p>
+                    </div>
+
+                    <a href="#contact" class="plan-cta-bar">
+                        <span>GET STARTED</span>
+                        <span class="plan-cta-arrow">↗</span>
                     </a>
-                    <a href="https://github.com/" target="_blank" class="contact-link-item">
-                        <span class="contact-link-label">GitHub</span>
-                        <span class="contact-link-value">github.com/sukhabarik</span>
-                        <span class="contact-link-arrow">→</span>
-                    </a>
-                    <a href="https://linkedin.com/" target="_blank" class="contact-link-item">
-                        <span class="contact-link-label">LinkedIn</span>
-                        <span class="contact-link-value">linkedin.com/in/sukhabarik</span>
-                        <span class="contact-link-arrow">→</span>
-                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="faq-section" id="faq">
+        <div class="section-grid-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container faq-grid">
+            <div class="faq-left reveal">
+                <div class="eyebrow-badge">
+                    <span class="eyebrow-icon">+</span>
+                    <span>FAQ</span>
+                </div>
+                <h2 class="display-heading">
+                    <span>FREQUENT</span>
+                    <span class="text-muted">QUESTIONS</span>
+                </h2>
+            </div>
+
+            <div class="faq-list reveal">
+                <div class="faq-item active">
+                    <button class="faq-question" aria-expanded="true">
+                        <span>1. WHAT TECHNOLOGIES DO YOU SPECIALIZE IN?</span>
+                        <span class="faq-icon">−</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>I work across frontend fundamentals (HTML5, CSS3, JavaScript) and the modern MERN stack
+                            including React 19, Tailwind CSS 4, React Router 7, Node.js, Express 5, and MongoDB.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>2. WHAT IS ISTUDIO E-COMMERCE?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>iStudio E-Commerce is my full-stack MERN project on GitHub featuring JWT authentication,
+                            product search and reviews, wishlist &amp; cart management, coupon discounts, order tracking,
+                            and an admin dashboard powered by Recharts.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>3. WHAT IS YOUR EDUCATIONAL BACKGROUND?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>I am currently pursuing my Master's degree (M.Tech) at Trident Engineering College in India,
+                            combining academic depth with practical full-stack web engineering.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>4. ARE YOU AVAILABLE FOR INTERNSHIPS OR COLLABORATIONS?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! I am open to frontend and full-stack developer roles, internships, and freelance web
+                            projects. Feel free to reach out directly via email at sukhabarik3@gmail.com.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>5. WHERE CAN I VIEW YOUR SOURCE CODE?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>All of my public repositories, including iStudio E-Commerce and this portfolio, are available
+                            at github.com/sukhatech.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Banner -->
+    <section class="contact-cta-section" id="contact">
+        <div class="container">
+            <div class="contact-banner reveal">
+                <div class="contact-banner-bg">
+                    <img src="images/about.jpg" alt="" aria-hidden="true">
+                    <div class="contact-banner-overlay"></div>
+                </div>
+
+                <form class="contact-form-card" id="contact-form">
+                    <div class="form-card-header">Sukha<span>®</span></div>
+                    <div class="form-card-body">
+                        <h3>Reach Out to Me</h3>
+                        <label for="c-name">Name</label>
+                        <input type="text" id="c-name" name="name" placeholder="Your Name" required>
+
+                        <label for="c-email">Email</label>
+                        <input type="email" id="c-email" name="email" placeholder="you@example.com" required>
+
+                        <label for="c-message">Message</label>
+                        <textarea id="c-message" name="message" rows="3" placeholder="Tell me about your project..."
+                            required></textarea>
+
+                        <button type="submit" class="btn-black-full">SEND MESSAGE</button>
+                    </div>
+                </form>
+
+                <div class="contact-banner-copy">
+                    <div class="eyebrow-badge light">
+                        <span class="eyebrow-icon">+</span>
+                        <span>GET IN TOUCH</span>
+                    </div>
+                    <h2>LET'S CREATE<br>TOGETHER</h2>
+                    <div class="banner-plus">+</div>
+                    <h4>RESULTS-DRIVEN CODE</h4>
+                    <p>Crafting responsive interfaces and scalable full-stack products tailored to real user needs.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-left">
-                <span class="footer-logo">Sukha<span class="accent-dot">.</span></span>
-                <span class="footer-copy">© 2026 — All rights reserved</span>
+    <footer class="site-footer">
+        <div class="section-grid-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-bio">
+                    <p>Focused on crafting clean and intuitive web experiences that blend <strong>usability, design, and
+                            full-stack performance</strong>.</p>
+                    <div class="footer-contact-meta">
+                        <span>Trident Engineering College • India</span>
+                        <a href="mailto:sukhabarik3@gmail.com">sukhabarik3@gmail.com</a>
+                    </div>
+                </div>
+
+                <form class="footer-quick-ping" id="footer-form">
+                    <label for="quick-email">Quick Connect</label>
+                    <input type="email" id="quick-email" placeholder="you@example.com" required>
+                    <button type="submit" class="btn-black-full">STAY IN TOUCH</button>
+                </form>
             </div>
-            <div class="footer-right">
-                <span class="footer-note">Designed & Developed with ♥</span>
+
+            <div class="footer-bottom">
+                <div class="footer-links-group">
+                    <div>
+                        <span class="footer-col-title">Navigation</span>
+                        <a href="#hero">Home</a>
+                        <a href="#about">About Me</a>
+                        <a href="#services">Services</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div>
+                        <span class="footer-col-title">Socials</span>
+                        <a href="https://github.com/sukhatech" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="https://github.com/sukhatech/istudioEcommerce" target="_blank"
+                            rel="noopener noreferrer">iStudio Repo ↗</a>
+                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                        <a href="mailto:sukhabarik3@gmail.com">Email ↗</a>
+                    </div>
+                </div>
+
+                <div class="footer-giant-wordmark">Sukha<span>®</span></div>
             </div>
         </div>
+
+        <div class="footer-copyright-bar">
+            <span>© 2026 Sukha Ranjan Barik — All Rights Reserved</span>
+        </div>
     </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="script.js"></script>
 </body>
